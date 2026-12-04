@@ -6,8 +6,8 @@
 # The app it installs is signed with Developer ID, notarized and stapled by
 # the same workflow (ADR 0004), so Gatekeeper opens it without prompting.
 cask "boopstash" do
-  version "0.5.2"
-  sha256 "618ed330998346f45670bd56cffe3218bc0fd5ed12039b60d3509d0d3928fbee"
+  version "0.5.3"
+  sha256 "7db939445cf63150786c7bd3b0d40766800a2a93879b76750085a71cdea4335d"
 
   url "https://github.com/lemehmet/boopstash/releases/download/v#{version}/BoopStash-#{version}.zip"
   name "BoopStash"
